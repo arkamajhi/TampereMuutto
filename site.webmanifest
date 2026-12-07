@@ -1,0 +1,19 @@
+{
+  "name": "TampereMuutto — Moving Services in Tampere",
+  "short_name": "TampereMuutto",
+  "description": "Fixed-price home removals (300 € – 450 €) and fixed hourly rates (100 €/h & 150 €/h) across Tampere and Pirkanmaa.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBFBFD",
+  "theme_color": "#1D1D1F",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "Orange TampereMuutto Logo on Moving Truck.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

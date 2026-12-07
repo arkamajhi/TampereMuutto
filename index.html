@@ -1,0 +1,2081 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TampereMuutto — Fixed-Price Home Removals &amp; Hourly Van Service in Tampere (tamperemuutto.fi)</title>
+  <meta name="description" content="TampereMuutto (tamperemuutto.fi): Transparent moving in Tampere &amp; Pirkanmaa. Fixed apartment removals (300 €–450 €) or fixed hourly van &amp; movers (100 €/h Van + Driver, 150 €/h Van + Driver + Moving Help). VAT 25.5% included, 0 € upfront." />
+  <meta name="keywords" content="muutto Tampere, muuttopalvelu Tampere, kiinteähintainen muutto Tampere, pakettiauto ja kuljettaja Tampere, TampereMuutto, tamperemuutto.fi, Pirkanmaa muutto" />
+  <link rel="canonical" href="https://tamperemuutto.fi/" />
+  <meta property="og:title" content="TampereMuutto — Transparent Home Removals &amp; Hourly Van Service in Tampere" />
+  <meta property="og:description" content="Fixed-price apartment moves (300 €, 350 €, 400 €, 450 €) or fixed hourly service (100 €/h &amp; 150 €/h) across Tampere &amp; Pirkanmaa. VAT 25.5% included." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tamperemuutto.fi/" />
+
+  <!-- Schema.org MovingCompany Structured Data for TampereMuutto -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MovingCompany",
+    "@id": "https://tamperemuutto.fi/#organization",
+    "name": "TampereMuutto",
+    "url": "https://tamperemuutto.fi",
+    "telephone": "+358449318824",
+    "email": "tyozyoy@gmail.com",
+    "priceRange": "100€ - 450€",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tampere",
+      "addressRegion": "Pirkanmaa",
+      "addressCountry": "FI"
+    },
+    "areaServed": [
+      "Tampere", "Keskusta", "Kaleva", "Hervanta", "Tammela",
+      "Vuores", "Tesoma", "Lielahti", "Pirkkala", "Nokia", "Ylöjärvi"
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "TampereMuutto Fixed & Hourly Moving Services",
+      "itemListElement": [
+        { "@type": "Offer", "name": "Fixed-Price Home Removal 0–25 m²", "price": "300.00", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Fixed-Price Home Removal 25–35 m²", "price": "350.00", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Fixed-Price Home Removal 35–45 m²", "price": "400.00", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Fixed-Price Home Removal 45–55 m²", "price": "450.00", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Hourly Van + Driver", "price": "100.00", "priceCurrency": "EUR" },
+        { "@type": "Offer", "name": "Hourly Van + Driver + Moving Help", "price": "150.00", "priceCurrency": "EUR" }
+      ]
+    }
+  }
+  </script>
+
+  <!-- Plus Jakarta Sans & Inter Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#FBFBFD',
+            stonebg: '#F5F5F7',
+            ink: '#1D1D1F',
+            muted: '#6E6E73',
+            hairline: '#E5E5EA',
+            amberaccent: '#D97706',
+            amberdeep: '#B45309',
+          },
+          boxShadow: {
+            'apple-card': '0 2px 14px rgba(29, 29, 31, 0.03)',
+            'apple-selected': '0 0 0 2px #1D1D1F, 0 12px 28px rgba(29, 29, 31, 0.08)',
+            'apple-bar': '0 -4px 28px rgba(29, 29, 31, 0.07)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FBFBFD;
+      color: #1D1D1F;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    .display-wide {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      letter-spacing: -0.035em;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: transparent;
+      cursor: pointer;
+    }
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 6px;
+      border-radius: 999px;
+      background: #E5E5EA;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      margin-top: -10px;
+      height: 26px;
+      width: 26px;
+      border-radius: 50%;
+      background: #1D1D1F;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 3px 10px rgba(29, 29, 31, 0.22);
+      transition: transform 0.15s ease;
+    }
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.08);
+    }
+
+    .step-section {
+      transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  </style>
+</head>
+<body class="bg-canvas text-ink pb-32 selection:bg-amberaccent selection:text-white">
+
+  <!-- Sticky Top Minimal Navigation Bar -->
+  <header class="sticky top-0 z-40 bg-canvas/85 backdrop-blur-xl border-b border-hairline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Wordmark -->
+      <a href="#" class="flex items-center gap-3 group focus:outline-none">
+        <span class="w-8 h-8 rounded-xl bg-ink text-white flex items-center justify-center transition-transform group-hover:scale-105">
+          <svg class="w-4 h-4 text-amberaccent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+            <path d="m3.3 7 8.7 5 8.7-5" />
+            <path d="M12 22V12" />
+          </svg>
+        </span>
+        <div class="flex items-baseline gap-2">
+          <span class="display-wide font-extrabold text-lg sm:text-xl text-ink">TampereMuutto</span>
+          <span class="hidden lg:inline-block text-xs font-medium text-muted">tamperemuutto.fi</span>
+        </div>
+      </a>
+
+      <!-- Center Direct Local Tampere Line -->
+      <a
+        href="tel:+358449318824"
+        class="hidden md:inline-flex items-center gap-2 text-xs font-medium text-muted hover:text-ink bg-stonebg border border-hairline px-3.5 py-1.5 rounded-full transition-colors"
+      >
+        <span class="w-2 h-2 rounded-full bg-amberaccent"></span>
+        <span>044 931 8824</span>
+        <span class="opacity-30">|</span>
+        <span data-i18n="navArea">Tampere &amp; Pirkanmaa</span>
+      </a>
+
+      <!-- Right Actions: Language Switcher + Live Total Pill -->
+      <div class="flex items-center gap-2.5">
+        <button
+          id="langToggleBtn"
+          type="button"
+          onclick="toggleLanguage()"
+          class="px-3.5 py-1.5 rounded-full text-xs font-semibold border border-hairline bg-white hover:bg-stonebg text-ink transition-colors focus:outline-none focus:ring-2 focus:ring-amberaccent/50"
+          aria-label="Switch language between English and Finnish"
+        >
+          <span id="langLabel">FI</span>
+        </button>
+
+        <button
+          type="button"
+          onclick="openBookingModal()"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-ink text-white hover:bg-neutral-800 transition-all tabular-nums focus:outline-none focus:ring-2 focus:ring-amberaccent"
+        >
+          <span id="headerTotalPill">350 €</span>
+          <svg class="w-3.5 h-3.5 text-amberaccent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-8 pt-10 sm:pt-16">
+
+    <!-- WIDE EDITORIAL HERO & ARCHITECTURAL NOKIA ARENA SHOWCASE -->
+    <section class="mb-16 sm:mb-24">
+      <div class="max-w-4xl mb-8 sm:mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-stonebg border border-hairline text-xs font-semibold text-ink mb-5">
+          <span class="w-2 h-2 rounded-full bg-amberaccent"></span>
+          <span data-i18n="heroEyebrow">TAMPERE • PIRKANMAA • TRANSPARENT MOVING</span>
+        </div>
+
+        <h1 class="display-wide text-4xl sm:text-6xl lg:text-[4.35rem] font-extrabold text-ink leading-[1.03] mb-5" data-i18n="heroTitle">
+          You relax while we do the moving.
+        </h1>
+
+        <p class="text-base sm:text-xl text-muted max-w-2xl leading-relaxed" data-i18n="heroSubtitle">
+          Choose an all-inclusive fixed apartment removal (300 € – 450 €) or a fixed hourly van &amp; mover rate (100 €/h or 150 €/h). VAT 25.5% included, 0 € upfront.
+        </p>
+      </div>
+
+      <!-- Wide Architectural Showcase with Uploaded Image -->
+      <div class="rounded-[28px] overflow-hidden bg-white border border-hairline shadow-apple-card">
+        <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <!-- Main High-Resolution Photo Frame -->
+          <div id="heroImageContainer" class="lg:col-span-8 relative min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] bg-stonebg overflow-hidden flex items-end">
+            <img
+              id="heroNokiaArenaImg"
+              src="Orange TampereMuutto Logo on Moving Truck.png"
+              alt="TampereMuutto moving truck with orange logo parked outside Nokia Arena in Tampere"
+              class="w-full h-full min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] object-cover object-bottom block"
+              onerror="handleHeroImageError(this)"
+            />
+
+            <!-- Crisp Architectural Nokia Arena + TampereMuutto Truck Vector Fallback (shown only if local PNG cannot load in sandbox) -->
+            <div id="heroArenaSvgFallback" class="hidden w-full h-full min-h-[420px] sm:min-h-[480px] lg:min-h-[540px] bg-gradient-to-b from-[#DCE6F2] via-[#E8EDF2] to-[#D4D8DD] relative flex flex-col justify-between p-6 sm:p-10 select-none">
+              <div class="flex items-center justify-between">
+                <span class="px-3.5 py-1.5 rounded-full bg-white/90 backdrop-blur border border-hairline text-xs font-bold text-ink shadow-sm">
+                  NOKIA ARENA • TAMPERE
+                </span>
+                <span class="px-3.5 py-1.5 rounded-full bg-ink text-white text-xs font-bold">
+                  TAMPEREMUUTTO.FI
+                </span>
+              </div>
+
+              <!-- Architectural Facade & Moving Truck SVG -->
+              <svg viewBox="0 0 900 420" class="w-full h-auto max-h-[380px] drop-shadow-sm" role="img" aria-label="TampereMuutto truck outside Nokia Arena Tampere">
+                <!-- Left Building -->
+                <rect x="20" y="40" width="160" height="330" fill="#B8BEC6" />
+                <line x1="60" y1="40" x2="60" y2="370" stroke="#9EA5AE" stroke-width="2" />
+                <line x1="100" y1="40" x2="100" y2="370" stroke="#9EA5AE" stroke-width="2" />
+                <line x1="140" y1="40" x2="140" y2="370" stroke="#9EA5AE" stroke-width="2" />
+                <!-- Nokia Arena Timber & Steel Lattice Facade -->
+                <path d="M180 65 Q450 20 720 65 L720 370 L180 370 Z" fill="#2A313B" />
+                <rect x="180" y="155" width="540" height="125" fill="#A87C4F" opacity="0.88" />
+                <g stroke="#E5E9EF" stroke-width="4" opacity="0.85">
+                  <line x1="200" y1="65" x2="250" y2="280" />
+                  <line x1="250" y1="58" x2="300" y2="280" />
+                  <line x1="300" y1="52" x2="350" y2="280" />
+                  <line x1="350" y1="48" x2="400" y2="280" />
+                  <line x1="400" y1="45" x2="450" y2="280" />
+                  <line x1="450" y1="45" x2="500" y2="280" />
+                  <line x1="500" y1="48" x2="550" y2="280" />
+                  <line x1="550" y1="52" x2="600" y2="280" />
+                  <line x1="600" y1="58" x2="650" y2="280" />
+                  <line x1="650" y1="65" x2="700" y2="280" />
+                </g>
+                <!-- Glass Entrance -->
+                <rect x="180" y="280" width="540" height="90" fill="#18202A" />
+                <text x="315" y="312" fill="#FFFFFF" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="18" letter-spacing="3">ENTRANCE A</text>
+                <!-- Right Building -->
+                <rect x="720" y="20" width="160" height="350" fill="#CFD5DC" />
+                <!-- Plaza Ground -->
+                <polygon points="0,370 900,370 900,420 0,420" fill="#C4C9D0" />
+                <line x1="0" y1="370" x2="900" y2="370" stroke="#8C939C" stroke-width="2" />
+                <!-- TampereMuutto Box Truck -->
+                <g transform="translate(430, 268)">
+                  <!-- Cab -->
+                  <path d="M18 52 L55 52 L55 96 L8 96 L8 72 Z" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2" />
+                  <polygon points="18,56 42,56 42,72 13,72" fill="#2A3441" />
+                  <!-- Box Body -->
+                  <rect x="55" y="24" width="235" height="72" rx="6" fill="#FFFFFF" stroke="#1D1D1F" stroke-width="2" />
+                  <!-- Brand Text on Truck -->
+                  <text x="72" y="54" fill="#1D1D1F" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="19" letter-spacing="-0.5">TAMPERE MUUTTO</text>
+                  <rect x="72" y="61" width="115" height="4" rx="2" fill="#D97706" />
+                  <text x="72" y="79" fill="#D97706" font-family="Inter, sans-serif" font-weight="700" font-size="12">044 931 8824 | tamperemuutto.fi</text>
+                  <!-- Wheels -->
+                  <circle cx="34" cy="98" r="13" fill="#1D1D1F" />
+                  <circle cx="34" cy="98" r="6" fill="#D1D5DB" />
+                  <circle cx="242" cy="98" r="13" fill="#1D1D1F" />
+                  <circle cx="242" cy="98" r="6" fill="#D1D5DB" />
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <!-- Right Editorial Spec & Local Coverage Column -->
+          <div class="lg:col-span-4 bg-white p-7 sm:p-10 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-hairline">
+            <div class="space-y-6">
+              <div>
+                <p class="text-[11px] font-bold uppercase tracking-widest text-amberdeep mb-1.5" data-i18n="specLabel">
+                  TAMPEREMUUTTO.FI • DIRECT DISPATCH
+                </p>
+                <h2 class="display-wide text-2xl sm:text-3xl font-bold text-ink leading-tight" data-i18n="specTitle">
+                  Fixed apartment moves or simple hourly rates.
+                </h2>
+              </div>
+
+              <ul class="space-y-3.5 text-sm text-ink">
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 mt-0.5 text-amberdeep">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span data-i18n="trustPill1">VAT 25.5% included in every listed price</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 mt-0.5 text-amberdeep">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span data-i18n="trustPill2">Movers, van, blankets, straps &amp; cargo security</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 mt-0.5 text-amberdeep">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span data-i18n="trustPill3">0 € due today — pay after move &amp; inspection</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="w-5 h-5 rounded-full bg-amber-50 border border-amber-200 flex items-center justify-center shrink-0 mt-0.5 text-amberdeep">
+                    <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span data-i18n="trustPill4">Tampere, Pirkkala, Nokia &amp; Ylöjärvi</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-6 mt-6 border-t border-hairline">
+              <a
+                href="#step1Section"
+                class="w-full inline-flex items-center justify-between px-6 py-4 rounded-2xl bg-ink hover:bg-neutral-800 text-white font-semibold text-sm transition-all group focus:outline-none focus:ring-2 focus:ring-amberaccent"
+              >
+                <span data-i18n="heroStartBtn">Configure your move</span>
+                <svg class="w-4 h-4 text-amberaccent transition-transform group-hover:translate-x-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALM 3-STEP APPLE STORE-STYLE CONFIGURATOR -->
+    <div class="max-w-4xl mx-auto">
+
+      <!-- STEP 01: Choose Pricing Model -->
+      <section id="step1Section" class="step-section mb-14 sm:mb-16 scroll-mt-24">
+        <div class="mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-amberdeep block mb-1.5" data-i18n="step1Label">
+            STEP 01 / 03
+          </span>
+          <h2 class="display-wide text-2xl sm:text-4xl font-bold text-ink" data-i18n="step1Heading">
+            How would you like to price your move?
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+          <!-- Model A: Fixed-Price Home Removal -->
+          <button
+            id="modeFixedBtn"
+            type="button"
+            onclick="selectPricingMode('fixed', true)"
+            class="text-left bg-white rounded-[28px] p-7 sm:p-8 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-11 h-11 rounded-2xl bg-stonebg border border-hairline flex items-center justify-center text-ink">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                  </svg>
+                </div>
+                <span class="text-xs font-bold text-ink bg-stonebg border border-hairline px-3 py-1 rounded-full tabular-nums">
+                  300 € – 450 €
+                </span>
+              </div>
+
+              <h3 class="display-wide text-xl sm:text-2xl font-bold text-ink mb-2" data-i18n="modeFixedTitle">
+                Fixed-Price Home Removal
+              </h3>
+              <p class="text-sm text-muted leading-relaxed" data-i18n="modeFixedDesc">
+                All-inclusive flat rate by apartment size (0–55 m²). Movers, van, security, and VAT 25.5% included.
+              </p>
+            </div>
+          </button>
+
+          <!-- Model B: Fixed Hourly Rate -->
+          <button
+            id="modeHourlyBtn"
+            type="button"
+            onclick="selectPricingMode('hourly', true)"
+            class="text-left bg-white rounded-[28px] p-7 sm:p-8 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-5">
+                <div class="w-11 h-11 rounded-2xl bg-amber-50 border border-amber-200/80 flex items-center justify-center text-amberdeep">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <span class="text-xs font-bold text-amberdeep bg-amber-50 border border-amber-200/80 px-3 py-1 rounded-full tabular-nums">
+                  100 € / h • 150 € / h
+                </span>
+              </div>
+
+              <h3 class="display-wide text-xl sm:text-2xl font-bold text-ink mb-2" data-i18n="modeHourlyTitle">
+                Fixed Hourly Rate
+              </h3>
+              <p class="text-sm text-muted leading-relaxed" data-i18n="modeHourlyDesc">
+                Transparent hourly rate for single items, partial moves, or flexible schedules. VAT 25.5% included.
+              </p>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 02: Choose Exact Tier (Fixed Apartment Sizes OR Hourly Options) -->
+      <section id="step2Section" class="step-section mb-14 sm:mb-16 scroll-mt-24">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-amberdeep block mb-1.5" data-i18n="step2Label">
+              STEP 02 / 03
+            </span>
+            <h2 id="step2Heading" class="display-wide text-2xl sm:text-4xl font-bold text-ink" data-i18n="step2HeadingFixed">
+              Select your apartment size.
+            </h2>
+          </div>
+
+          <!-- Quick-Switch Pill so users can compare Fixed vs Hourly effortlessly -->
+          <div class="inline-flex p-1 rounded-full bg-stonebg border border-hairline self-start sm:self-auto">
+            <button
+              id="quickSwitchFixed"
+              type="button"
+              onclick="selectPricingMode('fixed', false)"
+              class="px-3.5 py-1.5 rounded-full text-xs font-bold transition-all"
+              data-i18n="quickFixedPill"
+            >
+              Fixed Size
+            </button>
+            <button
+              id="quickSwitchHourly"
+              type="button"
+              onclick="selectPricingMode('hourly', false)"
+              class="px-3.5 py-1.5 rounded-full text-xs font-bold transition-all"
+              data-i18n="quickHourlyPill"
+            >
+              Hourly Rate
+            </button>
+          </div>
+        </div>
+
+        <!-- PANEL A: 4 Fixed-Price Apartment Tiers (300 €, 350 €, 400 €, 450 €) -->
+        <div id="fixedTiersPanel" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Tier 1: 0–25 m² — 300 € -->
+          <button
+            id="fixedCard_0_25"
+            type="button"
+            onclick="selectFixedTier('0_25', true)"
+            class="fixed-tier-card text-left bg-white rounded-[26px] p-6 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-muted">0–25 m²</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-3 tabular-nums">
+                <span class="display-wide text-3xl font-extrabold text-ink">300 €</span>
+                <span class="text-xs font-semibold text-muted" data-i18n="alkLabel">alk.</span>
+              </div>
+              <p class="text-xs text-muted leading-relaxed" data-i18n="fixedCardDesc">
+                VAT included. Movers, van and security.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-hairline text-xs font-semibold text-ink flex items-center justify-between">
+              <span data-i18n="studioLabel">Studio / Small</span>
+              <span class="tier-check text-amberdeep font-bold"></span>
+            </div>
+          </button>
+
+          <!-- Tier 2: 25–35 m² — 350 € (Most Popular) -->
+          <button
+            id="fixedCard_25_35"
+            type="button"
+            onclick="selectFixedTier('25_35', true)"
+            class="fixed-tier-card text-left bg-white rounded-[26px] p-6 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-muted">25–35 m²</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-[10px] font-bold text-amberdeep" data-i18n="popularBadge">
+                  Most Popular
+                </span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-3 tabular-nums">
+                <span class="display-wide text-3xl font-extrabold text-ink">350 €</span>
+                <span class="text-xs font-semibold text-muted" data-i18n="alkLabel">alk.</span>
+              </div>
+              <p class="text-xs text-muted leading-relaxed" data-i18n="fixedCardDesc">
+                VAT included. Movers, van and security.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-hairline text-xs font-semibold text-ink flex items-center justify-between">
+              <span data-i18n="oneRoomLabel">1 Room / Studio+</span>
+              <span class="tier-check text-amberdeep font-bold"></span>
+            </div>
+          </button>
+
+          <!-- Tier 3: 35–45 m² — 400 € -->
+          <button
+            id="fixedCard_35_45"
+            type="button"
+            onclick="selectFixedTier('35_45', true)"
+            class="fixed-tier-card text-left bg-white rounded-[26px] p-6 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-muted">35–45 m²</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-3 tabular-nums">
+                <span class="display-wide text-3xl font-extrabold text-ink">400 €</span>
+                <span class="text-xs font-semibold text-muted" data-i18n="alkLabel">alk.</span>
+              </div>
+              <p class="text-xs text-muted leading-relaxed" data-i18n="fixedCardDesc">
+                VAT included. Movers, van and security.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-hairline text-xs font-semibold text-ink flex items-center justify-between">
+              <span data-i18n="twoRoomSmallLabel">1–2 Rooms</span>
+              <span class="tier-check text-amberdeep font-bold"></span>
+            </div>
+          </button>
+
+          <!-- Tier 4: 45–55 m² — 450 € -->
+          <button
+            id="fixedCard_45_55"
+            type="button"
+            onclick="selectFixedTier('45_55', true)"
+            class="fixed-tier-card text-left bg-white rounded-[26px] p-6 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="text-xs font-bold uppercase tracking-wider text-muted">45–55 m²</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-3 tabular-nums">
+                <span class="display-wide text-3xl font-extrabold text-ink">450 €</span>
+                <span class="text-xs font-semibold text-muted" data-i18n="alkLabel">alk.</span>
+              </div>
+              <p class="text-xs text-muted leading-relaxed" data-i18n="fixedCardDesc">
+                VAT included. Movers, van and security.
+              </p>
+            </div>
+            <div class="mt-5 pt-3 border-t border-hairline text-xs font-semibold text-ink flex items-center justify-between">
+              <span data-i18n="twoRoomLargeLabel">2 Rooms</span>
+              <span class="tier-check text-amberdeep font-bold"></span>
+            </div>
+          </button>
+        </div>
+
+        <!-- PANEL B: 2 Fixed Hourly Rate Options (100 €/h & 150 €/h) + 2–8h Duration Selector -->
+        <div id="hourlyTiersPanel" class="hidden space-y-5">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <!-- Hourly Option 1: 100 € / h — Van + Driver -->
+            <button
+              id="hourlyCard_van_driver"
+              type="button"
+              onclick="selectHourlyTier('van_driver')"
+              class="text-left bg-white rounded-[26px] p-7 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-muted" data-i18n="hourlyOption1Tag">OPTION 01</span>
+                  <div class="text-right tabular-nums">
+                    <span class="display-wide text-3xl font-extrabold text-ink">100 €</span>
+                    <span class="text-xs font-semibold text-muted">/ h</span>
+                  </div>
+                </div>
+                <h3 class="display-wide text-xl font-bold text-ink mb-2" data-i18n="hourly1Title">
+                  Van + Driver
+                </h3>
+                <p class="text-xs sm:text-sm text-muted leading-relaxed" data-i18n="hourly1Desc">
+                  VAT included. Van + experienced driver. Ideal when you have friends helping carry items.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold tabular-nums">
+                <span class="text-muted" data-i18n="estForHoursLabel">Estimate for selected hours:</span>
+                <span id="card100Subtotal" class="text-ink">300 €</span>
+              </div>
+            </button>
+
+            <!-- Hourly Option 2: 150 € / h — Van + Driver + Moving Help -->
+            <button
+              id="hourlyCard_van_driver_help"
+              type="button"
+              onclick="selectHourlyTier('van_driver_help')"
+              class="text-left bg-white rounded-[26px] p-7 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-3 mb-4">
+                  <span class="text-xs font-bold uppercase tracking-wider text-amberdeep" data-i18n="hourlyOption2Tag">OPTION 02 • FULL HELP</span>
+                  <div class="text-right tabular-nums">
+                    <span class="display-wide text-3xl font-extrabold text-ink">150 €</span>
+                    <span class="text-xs font-semibold text-amberdeep">/ h</span>
+                  </div>
+                </div>
+                <h3 class="display-wide text-xl font-bold text-ink mb-2" data-i18n="hourly2Title">
+                  Van + Driver + Moving Help
+                </h3>
+                <p class="text-xs sm:text-sm text-muted leading-relaxed" data-i18n="hourly2Desc">
+                  VAT included. Van + driver + dedicated moving helper for fast loading, stairs &amp; heavy furniture.
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-hairline flex items-center justify-between text-xs font-bold tabular-nums">
+                <span class="text-muted" data-i18n="estForHoursLabel">Estimate for selected hours:</span>
+                <span id="card150Subtotal" class="text-amberdeep">450 €</span>
+              </div>
+            </button>
+          </div>
+
+          <!-- Interactive 2–8 Hour Duration Selector -->
+          <div class="bg-white rounded-[26px] p-6 sm:p-8 border border-hairline shadow-apple-card">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+              <div>
+                <h3 class="text-base font-bold text-ink" data-i18n="hoursCardTitle">
+                  Estimated moving duration (2 h – 8 h)
+                </h3>
+                <p class="text-xs text-muted" data-i18n="hoursCardSub">
+                  Slide or tap an hour mark to update your live estimate.
+                </p>
+              </div>
+
+              <div class="inline-flex items-baseline gap-2 bg-stonebg px-4 py-2 rounded-2xl border border-hairline self-start sm:self-auto tabular-nums">
+                <span id="hoursCountDisplay" class="display-wide text-2xl font-extrabold text-ink">3</span>
+                <span class="text-xs font-semibold text-muted">h</span>
+                <span class="opacity-30">•</span>
+                <span id="hourlyEstimateBadge" class="text-sm sm:text-base font-extrabold text-amberdeep">300 €</span>
+              </div>
+            </div>
+
+            <input
+              id="hoursSlider"
+              type="range"
+              min="2"
+              max="8"
+              step="1"
+              value="3"
+              oninput="updateHours(this.value)"
+              class="w-full my-2"
+              aria-label="Estimated moving hours from 2 to 8"
+            />
+
+            <div class="grid grid-cols-7 gap-1.5 sm:gap-2 mt-4 tabular-nums">
+              <button type="button" data-hour-pill="2" onclick="updateHours(2)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">2 h</button>
+              <button type="button" data-hour-pill="3" onclick="updateHours(3)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">3 h</button>
+              <button type="button" data-hour-pill="4" onclick="updateHours(4)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">4 h</button>
+              <button type="button" data-hour-pill="5" onclick="updateHours(5)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">5 h</button>
+              <button type="button" data-hour-pill="6" onclick="updateHours(6)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">6 h</button>
+              <button type="button" data-hour-pill="7" onclick="updateHours(7)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">7 h</button>
+              <button type="button" data-hour-pill="8" onclick="updateHours(8)" class="hour-pill py-2 rounded-xl text-xs font-bold border border-hairline bg-stonebg text-ink hover:border-ink/40 transition-all">8 h</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 03: Optional Add-Ons & Live Receipt -->
+      <section id="step3Section" class="step-section mb-20 scroll-mt-24">
+        <div class="mb-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-amberdeep block mb-1.5" data-i18n="step3Label">
+            STEP 03 / 03
+          </span>
+          <h2 class="display-wide text-2xl sm:text-4xl font-bold text-ink" data-i18n="step3Heading">
+            Optional add-ons &amp; live receipt.
+          </h2>
+        </div>
+
+        <!-- 3 Optional Add-On Modules -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 sm:gap-5 mb-8 items-stretch">
+          <!-- 1. Moving Boxes (Cardboard Box Icon + 10 boxes 60 € / 20 boxes 90 €) -->
+          <div
+            id="extraBoxesCard"
+            class="extra-card bg-white rounded-[26px] p-5 sm:p-6 border border-hairline shadow-apple-card transition-all duration-200 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-10 h-10 rounded-2xl bg-amber-50 border border-amber-200/80 flex items-center justify-center text-amberdeep">
+                  <!-- Crisp Minimal Cardboard Box Vector Icon -->
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" />
+                    <path d="m3.3 7 8.7 5 8.7-5" />
+                    <path d="M12 22V12" />
+                    <path d="m7.5 4.5 9 5.15" />
+                  </svg>
+                </div>
+                <span id="extraBoxesBadge" class="text-xs font-bold text-ink bg-stonebg border border-hairline px-2.5 py-1 rounded-full tabular-nums">
+                  60 € / 90 €
+                </span>
+              </div>
+
+              <h3 class="text-base font-bold text-ink mb-1.5" data-i18n="extraBoxesTitle">Moving Boxes</h3>
+              <p class="text-xs text-muted leading-relaxed mb-4" data-i18n="extraBoxesDesc">
+                Large moving boxes · Max. weight 40 kg · External dimensions: (L) 58 × (W) 35 × (H) 41 cm · Free delivery in Tampere
+              </p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2 pt-3 border-t border-hairline tabular-nums">
+              <button
+                id="boxOption10Btn"
+                type="button"
+                onclick="selectBoxBundle(10)"
+                class="text-left p-2.5 rounded-2xl border border-hairline bg-stonebg hover:border-ink/40 transition-all focus:outline-none focus:ring-2 focus:ring-amberaccent"
+              >
+                <div class="text-xs font-bold text-ink" data-i18n="box10Title">10 boxes</div>
+                <div class="text-sm font-extrabold text-amberdeep mt-0.5">60 €</div>
+                <div class="text-[10px] text-muted" data-i18n="inclDeliveryLabel">incl. delivery</div>
+              </button>
+
+              <button
+                id="boxOption20Btn"
+                type="button"
+                onclick="selectBoxBundle(20)"
+                class="text-left p-2.5 rounded-2xl border border-hairline bg-stonebg hover:border-ink/40 transition-all focus:outline-none focus:ring-2 focus:ring-amberaccent"
+              >
+                <div class="text-xs font-bold text-ink" data-i18n="box20Title">20 boxes</div>
+                <div class="text-sm font-extrabold text-amberdeep mt-0.5">90 €</div>
+                <div class="text-[10px] text-muted" data-i18n="inclDeliveryLabel">incl. delivery</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Furniture Assembly & Disassembly (No numeric price — "At fixed affordable prices") -->
+          <button
+            id="extraAssemblyBtn"
+            type="button"
+            onclick="toggleExtra('assembly')"
+            class="extra-card text-left bg-white rounded-[26px] p-5 sm:p-6 border border-hairline shadow-apple-card transition-all duration-200 hover:border-ink/30 focus:outline-none focus:ring-2 focus:ring-amberaccent flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <div class="w-10 h-10 rounded-2xl bg-stonebg border border-hairline flex items-center justify-center text-ink">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                  </svg>
+                </div>
+                <span id="extraAssemblyCheck" class="w-6 h-6 rounded-full border border-hairline flex items-center justify-center text-white transition-colors shrink-0">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </span>
+              </div>
+
+              <div class="inline-block px-2.5 py-0.5 rounded-full bg-amber-50 border border-amber-200/80 text-[11px] font-bold text-amberdeep mb-2" data-i18n="extraAssemblyBadge">
+                At fixed affordable prices
+              </div>
+
+              <h3 class="text-base font-bold text-ink mb-1.5" data-i18n="extraAssemblyTitle">
+                Furniture assembly &amp; disassembly
+              </h3>
+              <p class="text-xs text-muted leading-relaxed" data-i18n="extraAssemblyDesc">
+                Beds, wardrobes, and tables disassembled and reassembled carefully. Confirmed at a fixed affordable rate before moving day.
+              </p>
+            </div>
+
+            <div class="mt-4 pt-3 border-t border-hairline flex items-center justify-between text-xs font-semibold text-ink">
+              <span data-i18n="extraAssemblyFooter">At fixed affordable prices</span>
+              <span id="extraAssemblyStateText" class="text-amberdeep font-bold"></span>
+            </div>
+          </button>
+
+          <!-- 3. Move-Out Cleaning (Dynamic by Apartment Size: 200 €, 250 €, 300 €, 350 €) -->
+          <div
+            id="extraCleaningCard"
+            class="extra-card bg-white rounded-[26px] p-5 sm:p-6 border border-hairline shadow-apple-card transition-all duration-200 flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <button
+                  type="button"
+                  onclick="toggleExtra('cleaning')"
+                  class="inline-flex items-center gap-2 text-left focus:outline-none"
+                >
+                  <span class="w-10 h-10 rounded-2xl bg-stonebg border border-hairline flex items-center justify-center text-ink">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z" />
+                    </svg>
+                  </span>
+                  <span id="extraCleaningPrice" class="text-xs font-extrabold text-amberdeep bg-amber-50 border border-amber-200/80 px-2.5 py-1 rounded-full tabular-nums">
+                    + 250 €
+                  </span>
+                </button>
+
+                <button
+                  id="extraCleaningToggleBtn"
+                  type="button"
+                  onclick="toggleExtra('cleaning')"
+                  aria-label="Toggle Move-Out Cleaning"
+                  class="w-6 h-6 rounded-full border border-hairline flex items-center justify-center text-white transition-colors shrink-0 focus:outline-none focus:ring-2 focus:ring-amberaccent"
+                >
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12" /></svg>
+                </button>
+              </div>
+
+              <div onclick="toggleExtra('cleaning')" class="cursor-pointer">
+                <h3 class="text-base font-bold text-ink mb-1" data-i18n="extraCleaningTitle">Move-out cleaning</h3>
+                <p id="extraCleaningSubtitle" class="text-xs text-muted leading-relaxed mb-3" data-i18n="extraCleaningDesc">
+                  Complete move-out cleaning priced by apartment size (200 € / 250 € / 300 € / 350 €).
+                </p>
+              </div>
+            </div>
+
+            <!-- 4 Apartment Size Cleaning Tiers (Auto-linked in Fixed mode, directly selectable in Hourly mode) -->
+            <div class="pt-3 border-t border-hairline">
+              <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-muted mb-2">
+                <span id="cleaningSizeCaption" data-i18n="cleaningLinkedCaption">Linked to apartment size</span>
+                <button
+                  type="button"
+                  onclick="toggleExtra('cleaning')"
+                  class="text-amberdeep hover:underline focus:outline-none"
+                  id="cleaningAddRemoveLink"
+                >
+                  + Add
+                </button>
+              </div>
+              <div class="grid grid-cols-2 gap-1.5 tabular-nums">
+                <button
+                  type="button"
+                  data-cleaning-tier="0_25"
+                  onclick="selectCleaningSizeTier('0_25')"
+                  class="cleaning-size-pill px-2.5 py-1.5 rounded-xl text-[11px] font-bold border border-hairline bg-stonebg text-ink flex items-center justify-between transition-all focus:outline-none"
+                >
+                  <span>0–25 m²</span>
+                  <span>200 €</span>
+                </button>
+                <button
+                  type="button"
+                  data-cleaning-tier="25_35"
+                  onclick="selectCleaningSizeTier('25_35')"
+                  class="cleaning-size-pill px-2.5 py-1.5 rounded-xl text-[11px] font-bold border border-hairline bg-stonebg text-ink flex items-center justify-between transition-all focus:outline-none"
+                >
+                  <span>25–35 m²</span>
+                  <span>250 €</span>
+                </button>
+                <button
+                  type="button"
+                  data-cleaning-tier="35_45"
+                  onclick="selectCleaningSizeTier('35_45')"
+                  class="cleaning-size-pill px-2.5 py-1.5 rounded-xl text-[11px] font-bold border border-hairline bg-stonebg text-ink flex items-center justify-between transition-all focus:outline-none"
+                >
+                  <span>35–45 m²</span>
+                  <span>300 €</span>
+                </button>
+                <button
+                  type="button"
+                  data-cleaning-tier="45_55"
+                  onclick="selectCleaningSizeTier('45_55')"
+                  class="cleaning-size-pill px-2.5 py-1.5 rounded-xl text-[11px] font-bold border border-hairline bg-stonebg text-ink flex items-center justify-between transition-all focus:outline-none"
+                >
+                  <span>45–55 m²</span>
+                  <span>350 €</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Itemized Receipt Card -->
+        <div class="bg-white rounded-[28px] border border-hairline p-7 sm:p-10 shadow-apple-card">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 border-b border-hairline">
+            <div>
+              <h3 class="display-wide text-xl sm:text-2xl font-bold text-ink" data-i18n="summaryCardTitle">
+                Your TampereMuutto Summary
+              </h3>
+              <p class="text-xs sm:text-sm text-muted mt-0.5" data-i18n="summaryCardSub">
+                VAT 25.5% included • Transparent Tampere pricing.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-1.5 text-xs font-bold text-amberdeep bg-amber-50 border border-amber-200/80 px-3.5 py-1.5 rounded-full self-start sm:self-auto">
+              <span class="w-2 h-2 rounded-full bg-amberaccent"></span>
+              <span data-i18n="dueTodayBadge">0 € due today</span>
+            </span>
+          </div>
+
+          <div id="summaryLineItems" class="py-6 space-y-3.5 text-sm border-b border-hairline tabular-nums">
+            <!-- Populated dynamically via JS -->
+          </div>
+
+          <div class="pt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+            <div>
+              <div class="flex flex-wrap items-baseline gap-2.5 tabular-nums">
+                <span id="summaryTotalDisplay" class="display-wide text-3xl sm:text-4xl font-extrabold text-ink">350 €</span>
+                <span id="summaryAssemblySuffix" class="hidden text-xs sm:text-sm font-bold text-amberdeep">+ fixed affordable rate</span>
+                <span class="text-xs font-semibold text-muted" data-i18n="vatIncludedLabel">VAT 25.5% included</span>
+              </div>
+              <p class="text-xs text-muted mt-1" data-i18n="zeroUpfrontNote">
+                0 € due today — pay only after move completion &amp; inspection.
+              </p>
+            </div>
+
+            <button
+              type="button"
+              onclick="openBookingModal()"
+              class="w-full sm:w-auto px-8 py-4 rounded-full bg-ink hover:bg-neutral-800 text-white font-semibold text-sm transition-all focus:outline-none focus:ring-2 focus:ring-amberaccent"
+              data-i18n="ctaLockPrice"
+            >
+              Reserve Date — 0 € Today →
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAMPERE & PIRKANMAA NEIGHBORHOOD STRIP + FAQ ACCORDION -->
+    <section class="mb-16 pt-10 border-t border-hairline">
+      <div class="max-w-4xl mx-auto">
+        <div class="space-y-4 mb-10">
+          <p class="text-xs font-bold uppercase tracking-widest text-amberdeep" data-i18n="localEyebrow">
+            TAMPERE &amp; PIRKANMAA COVERAGE • 044 931 8824
+          </p>
+          <h2 class="display-wide text-2xl sm:text-4xl font-bold text-ink leading-tight" data-i18n="localHeading">
+            Moving across Tampere and Pirkanmaa.
+          </h2>
+          <p class="text-sm sm:text-base text-muted leading-relaxed" data-i18n="localBody">
+            Same clear pricing across Keskusta, Kaleva, Hervanta, Tammela, Vuores, Tesoma, Lielahti, Pirkkala, Nokia, and Ylöjärvi.
+          </p>
+
+          <div class="flex flex-wrap gap-2 pt-1">
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Keskusta</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Kaleva</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Hervanta</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Tammela</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Vuores</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Tesoma</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Lielahti</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Pirkkala</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Nokia</span>
+            <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white text-ink border border-hairline">Ylöjärvi</span>
+          </div>
+        </div>
+
+        <!-- Minimal FAQ Accordion -->
+        <div aria-labelledby="faqHeading">
+          <h2 id="faqHeading" class="display-wide text-xl sm:text-2xl font-bold text-ink mb-4" data-i18n="faqHeading">
+            Frequently Asked Questions
+          </h2>
+
+          <div class="divide-y divide-hairline bg-white rounded-[28px] border border-hairline px-6 sm:px-8 shadow-apple-card">
+            <details class="py-5 group" open>
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-ink">
+                <span data-i18n="faq1Q">Should I choose a Fixed-Price Home Removal or a Fixed Hourly Rate?</span>
+                <svg class="w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+              </summary>
+              <p class="mt-3 text-sm text-muted leading-relaxed" data-i18n="faq1A">
+                Fixed-Price Home Removals (300 € for 0–25 m², 350 € for 25–35 m², 400 € for 35–45 m², and 450 € for 45–55 m²) give you a predictable total with movers, van, security, and VAT included. If you only need a van with driver (100 €/h) or van, driver and moving help (150 €/h) for a shorter load or partial move, choose Fixed Hourly Rate.
+              </p>
+            </details>
+
+            <details class="py-5 group">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-ink">
+                <span data-i18n="faq2Q">Is VAT 25.5% included in all listed TampereMuutto prices?</span>
+                <svg class="w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+              </summary>
+              <p class="mt-3 text-sm text-muted leading-relaxed" data-i18n="faq2A">
+                Yes. Every fixed apartment removal tier (300 €–450 €) and both hourly rates (100 €/h and 150 €/h) already include Finnish VAT 25.5%, moving blankets, straps, and cargo protection.
+              </p>
+            </details>
+
+            <details class="py-5 group">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-sm sm:text-base text-ink">
+                <span data-i18n="faq3Q">When do I pay for my move?</span>
+                <svg class="w-4 h-4 text-muted shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+              </summary>
+              <p class="mt-3 text-sm text-muted leading-relaxed" data-i18n="faq3A">
+                You pay 0 € today when reserving your moving date. Payment is settled only after your move is completed and inspected.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimal Footer -->
+    <footer class="pt-6 pb-8 border-t border-hairline flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+      <div class="font-bold text-ink">TampereMuutto • tamperemuutto.fi</div>
+      <div data-i18n="footerTagline">Tampere &amp; Pirkanmaa • 044 931 8824 • tyozyoy@gmail.com</div>
+    </footer>
+  </main>
+
+  <!-- Sticky Bottom Action Bar (Apple Store Style) -->
+  <div class="fixed bottom-0 inset-x-0 z-30 bg-white/90 backdrop-blur-xl border-t border-hairline shadow-apple-bar">
+    <div class="max-w-4xl mx-auto px-4 sm:px-8 py-3.5 sm:py-4 flex items-center justify-between gap-4">
+      <div class="min-w-0">
+        <div class="flex items-baseline gap-2.5 tabular-nums">
+          <span id="stickyTotalPrice" class="display-wide text-xl sm:text-2xl font-extrabold text-ink">350 €</span>
+          <span id="stickyAssemblyNote" class="hidden text-[11px] font-bold text-amberdeep truncate">+ fixed affordable rate</span>
+          <span id="stickyRateMeta" class="text-xs font-semibold text-amberdeep truncate">Fixed 25–35 m²</span>
+        </div>
+        <p id="stickyPackageTitle" class="text-xs text-muted truncate">
+          VAT 25.5% included • 0 € due today
+        </p>
+      </div>
+
+      <button
+        type="button"
+        onclick="openBookingModal()"
+        class="shrink-0 px-6 sm:px-8 py-3 sm:py-3.5 rounded-full bg-ink hover:bg-neutral-800 text-white font-semibold text-xs sm:text-sm transition-all active:scale-[0.99] focus:outline-none focus:ring-2 focus:ring-amberaccent"
+        data-i18n="stickyCtaBtn"
+      >
+        Reserve Date — 0 € Today
+      </button>
+    </div>
+  </div>
+
+  <!-- WORKING RESERVATION MODAL WITH DIRECT EMAIL NOTIFICATION -->
+  <div
+    id="bookingModal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/45 backdrop-blur-sm overflow-y-auto"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalHeading"
+  >
+    <div class="bg-white rounded-[28px] max-w-lg w-full p-6 sm:p-8 border border-hairline shadow-2xl relative my-8">
+      <!-- Close Button -->
+      <button
+        type="button"
+        onclick="closeBookingModal()"
+        class="absolute top-6 right-6 w-8 h-8 rounded-full bg-stonebg hover:bg-neutral-200 flex items-center justify-center text-muted hover:text-ink transition-colors"
+        aria-label="Close modal"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+
+      <!-- Form State -->
+      <div id="bookingFormState">
+        <div class="mb-5 pr-8">
+          <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amberdeep bg-amber-50 border border-amber-200/80 px-3 py-1 rounded-full mb-3" data-i18n="modalBadge">
+            0 € DUE TODAY • TAMPEREMUUTTO.FI
+          </span>
+          <h3 id="modalHeading" class="display-wide text-2xl font-extrabold text-ink" data-i18n="modalTitle">
+            Reserve your TampereMuutto date.
+          </h3>
+          <p id="modalPackageSummary" class="text-xs sm:text-sm text-muted mt-1.5 font-semibold tabular-nums">
+            Fixed-Price Home Removal (25–35 m²) — 350 € VAT incl.
+          </p>
+        </div>
+
+        <form id="moveBookingForm" onsubmit="submitBooking(event)" class="space-y-3.5">
+          <!-- Row 1: Moving Date & Time Window -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="moveDate" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldDateLabel">
+                Moving Date *
+              </label>
+              <input
+                id="moveDate"
+                name="move_date"
+                type="date"
+                required
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="timeWindow" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldTimeLabel">
+                Time Window *
+              </label>
+              <select
+                id="timeWindow"
+                name="time_window"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              >
+                <option value="Morning (08:00–12:00)" data-i18n="timeMorning">Morning (08:00–12:00)</option>
+                <option value="Afternoon (12:00–17:00)" data-i18n="timeAfternoon">Afternoon (12:00–17:00)</option>
+                <option value="Flexible" selected data-i18n="timeFlexible">Flexible</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Row 2: Pickup & Drop-off Addresses -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="pickupAddress" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldPickupLabel">
+                Pickup Address in Tampere *
+              </label>
+              <input
+                id="pickupAddress"
+                name="pickup_address"
+                type="text"
+                required
+                placeholder="Itsenäisyydenkatu 18, Kaleva"
+                data-i18n-placeholder="fieldPickupPlaceholder"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="dropoffAddress" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldDropoffLabel">
+                Drop-off Address *
+              </label>
+              <input
+                id="dropoffAddress"
+                name="dropoff_address"
+                type="text"
+                required
+                placeholder="Opiskelijankatu 4, Hervanta"
+                data-i18n-placeholder="fieldDropoffPlaceholder"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+          </div>
+
+          <!-- Row 3: Full Name & Phone / WhatsApp -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="customerName" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldNameLabel">
+                Full Name *
+              </label>
+              <input
+                id="customerName"
+                name="customer_name"
+                type="text"
+                required
+                placeholder="Mikko Laine"
+                data-i18n-placeholder="fieldNamePlaceholder"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="customerPhone" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldPhoneLabel">
+                Phone / WhatsApp *
+              </label>
+              <input
+                id="customerPhone"
+                name="customer_phone"
+                type="tel"
+                required
+                placeholder="040 123 4567"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+          </div>
+
+          <!-- Row 4: Customer Email & Extra Notes -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            <div>
+              <label for="customerEmail" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldEmailLabel">
+                Customer Email
+              </label>
+              <input
+                id="customerEmail"
+                name="customer_email"
+                type="email"
+                placeholder="mikko@example.fi"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+
+            <div>
+              <label for="bookingNotes" class="block text-xs font-bold text-ink mb-1" data-i18n="fieldNotesLabel">
+                Extra Notes (stairs, elevator, heavy items)
+              </label>
+              <input
+                id="bookingNotes"
+                name="notes"
+                type="text"
+                placeholder="4th floor, elevator, washing machine..."
+                data-i18n-placeholder="fieldNotesPlaceholder"
+                class="w-full px-3.5 py-2.5 rounded-2xl bg-stonebg border border-hairline text-sm font-medium text-ink placeholder:text-muted/60 focus:outline-none focus:border-ink focus:bg-white transition-colors"
+              />
+            </div>
+          </div>
+
+          <!-- Submit Button with Loading Spinner -->
+          <button
+            id="bookingSubmitBtn"
+            type="submit"
+            class="w-full mt-2 py-4 rounded-full bg-ink hover:bg-neutral-800 disabled:opacity-60 text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 focus:outline-none focus:ring-2 focus:ring-amberaccent"
+          >
+            <svg id="submitSpinner" class="hidden w-4 h-4 animate-spin text-amberaccent" viewBox="0 0 24 24" fill="none">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+            </svg>
+            <span id="submitBtnText" data-i18n="modalSubmitBtn">Confirm Reservation — 0 € Today →</span>
+          </button>
+
+          <p class="text-[11px] text-center text-muted pt-0.5" data-i18n="modalDirectContact">
+            Direct Tampere line: 044 931 8824 • Dispatch: tyozyoy@gmail.com
+          </p>
+        </form>
+      </div>
+
+      <!-- Confirmation State with Reference ID, Full Receipt & Backup Buttons -->
+      <div id="bookingSuccessState" class="hidden py-2">
+        <div class="text-center mb-5">
+          <div class="w-12 h-12 rounded-full bg-amber-50 text-amberdeep flex items-center justify-center mx-auto mb-3 border border-amber-200">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polyline points="20 6 9 17 4 12" /></svg>
+          </div>
+          <span id="bookingRefBadge" class="inline-block px-3.5 py-1 rounded-full bg-stonebg border border-hairline text-xs font-bold text-ink mb-2.5 tabular-nums">
+            TM-2026-4821
+          </span>
+          <h3 class="display-wide text-2xl font-extrabold text-ink mb-1.5" data-i18n="successTitle">
+            Date reserved — 0 € due today.
+          </h3>
+          <p id="successDetails" class="text-xs sm:text-sm text-muted leading-relaxed">
+            Your booking details have been dispatched to tyozyoy@gmail.com.
+          </p>
+        </div>
+
+        <div id="confirmationReceiptBox" class="rounded-2xl bg-stonebg border border-hairline p-4 text-xs space-y-1.5 mb-5 text-ink">
+          <!-- Populated dynamically on submit -->
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-3">
+          <a
+            id="mailtoFallbackLink"
+            href="mailto:tyozyoy@gmail.com"
+            class="py-2.5 px-4 rounded-full border border-hairline bg-white hover:bg-stonebg text-ink text-xs font-semibold text-center transition-colors"
+            data-i18n="backupEmailBtn"
+          >
+            Email tyozyoy@gmail.com ↗
+          </a>
+          <a
+            id="whatsappConfirmLink"
+            href="https://wa.me/358449318824"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="py-2.5 px-4 rounded-full border border-hairline bg-white hover:bg-stonebg text-ink text-xs font-semibold text-center transition-colors"
+            data-i18n="backupWhatsAppBtn"
+          >
+            WhatsApp 044 931 8824 ↗
+          </a>
+        </div>
+
+        <button
+          type="button"
+          onclick="closeBookingModal()"
+          class="w-full py-3.5 rounded-full bg-ink text-white text-sm font-semibold hover:bg-neutral-800 transition-colors"
+          data-i18n="successCloseBtn"
+        >
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic, Bilingual EN / FI State & Email Notification Dispatch -->
+  <script>
+    const DISPATCH_EMAIL = 'tyozyoy@gmail.com';
+
+    function handleHeroImageError(imgEl) {
+      const attempt = parseInt(imgEl.getAttribute('data-attempt') || '0', 10);
+      if (attempt === 0) {
+        imgEl.setAttribute('data-attempt', '1');
+        imgEl.src = 'Orange%20TampereMuutto%20Logo%20on%20Moving%20Truck.png';
+      } else {
+        imgEl.classList.add('hidden');
+        const svgFallback = document.getElementById('heroArenaSvgFallback');
+        if (svgFallback) {
+          svgFallback.classList.remove('hidden');
+        }
+      }
+    }
+
+    const FIXED_TIERS = {
+      '0_25': {
+        id: '0_25',
+        sizeLabel: '0–25 m²',
+        price: 300,
+        cleaningPrice: 200,
+        nameEn: 'Fixed-Price Home Removal (0–25 m²)',
+        nameFi: 'Kiinteähintainen kotimuutto (0–25 m²)'
+      },
+      '25_35': {
+        id: '25_35',
+        sizeLabel: '25–35 m²',
+        price: 350,
+        cleaningPrice: 250,
+        nameEn: 'Fixed-Price Home Removal (25–35 m²)',
+        nameFi: 'Kiinteähintainen kotimuutto (25–35 m²)'
+      },
+      '35_45': {
+        id: '35_45',
+        sizeLabel: '35–45 m²',
+        price: 400,
+        cleaningPrice: 300,
+        nameEn: 'Fixed-Price Home Removal (35–45 m²)',
+        nameFi: 'Kiinteähintainen kotimuutto (35–45 m²)'
+      },
+      '45_55': {
+        id: '45_55',
+        sizeLabel: '45–55 m²',
+        price: 450,
+        cleaningPrice: 350,
+        nameEn: 'Fixed-Price Home Removal (45–55 m²)',
+        nameFi: 'Kiinteähintainen kotimuutto (45–55 m²)'
+      }
+    };
+
+    const BOX_BUNDLES = {
+      10: { count: 10, price: 60 },
+      20: { count: 20, price: 90 }
+    };
+
+    const HOURLY_TIERS = {
+      van_driver: {
+        id: 'van_driver',
+        rate: 100,
+        nameEn: 'Van + Driver (100 € / h)',
+        nameFi: 'Pakettiauto + Kuljettaja (100 € / h)'
+      },
+      van_driver_help: {
+        id: 'van_driver_help',
+        rate: 150,
+        nameEn: 'Van + Driver + Moving Help (150 € / h)',
+        nameFi: 'Pakettiauto + Kuljettaja + Kantoapu (150 € / h)'
+      }
+    };
+
+    const state = {
+      lang: 'en',
+      mode: 'fixed',              // 'fixed' | 'hourly'
+      fixedTierId: '25_35',       // default 25–35 m² (350 €)
+      cleaningSizeTierId: '25_35', // synced with fixedTierId in Fixed mode; selectable in Hourly mode
+      hourlyTierId: 'van_driver', // default Van + Driver (100 €/h)
+      hours: 3,                   // default 3 hours (2–8h)
+      extras: {
+        boxBundle: null,          // null | 10 (60 €) | 20 (90 €)
+        assembly: false,          // boolean ("At fixed affordable prices")
+        cleaning: false           // boolean (200 € / 250 € / 300 € / 350 €)
+      }
+    };
+
+    const i18n = {
+      en: {
+        navArea: 'Tampere & Pirkanmaa',
+        heroEyebrow: 'TAMPERE • PIRKANMAA • TRANSPARENT MOVING',
+        heroTitle: 'You relax while we do the moving.',
+        heroSubtitle: 'Choose an all-inclusive fixed apartment removal (300 € – 450 €) or a fixed hourly van & mover rate (100 €/h or 150 €/h). VAT 25.5% included, 0 € upfront.',
+        specLabel: 'TAMPEREMUUTTO.FI • DIRECT DISPATCH',
+        specTitle: 'Fixed apartment moves or simple hourly rates.',
+        trustPill1: 'VAT 25.5% included in every listed price',
+        trustPill2: 'Movers, van, blankets, straps & cargo security',
+        trustPill3: '0 € due today — pay after move & inspection',
+        trustPill4: 'Tampere, Pirkkala, Nokia & Ylöjärvi',
+        heroStartBtn: 'Configure your move',
+        step1Label: 'STEP 01 / 03',
+        step1Heading: 'How would you like to price your move?',
+        modeFixedTitle: 'Fixed-Price Home Removal',
+        modeFixedDesc: 'All-inclusive flat rate by apartment size (0–55 m²). Movers, van, security, and VAT 25.5% included.',
+        modeHourlyTitle: 'Fixed Hourly Rate',
+        modeHourlyDesc: 'Transparent hourly rate for single items, partial moves, or flexible schedules. VAT 25.5% included.',
+        step2Label: 'STEP 02 / 03',
+        step2HeadingFixed: 'Select your apartment size.',
+        step2HeadingHourly: 'Select hourly service & duration.',
+        quickFixedPill: 'Fixed Size',
+        quickHourlyPill: 'Hourly Rate',
+        alkLabel: 'alk.',
+        popularBadge: 'Most Popular',
+        fixedCardDesc: 'VAT included. Movers, van and security.',
+        studioLabel: 'Studio / Small',
+        oneRoomLabel: '1 Room / Studio+',
+        twoRoomSmallLabel: '1–2 Rooms',
+        twoRoomLargeLabel: '2 Rooms',
+        hourlyOption1Tag: 'OPTION 01',
+        hourlyOption2Tag: 'OPTION 02 • FULL HELP',
+        hourly1Title: 'Van + Driver',
+        hourly1Desc: 'VAT included. Van + experienced driver. Ideal when you have friends helping carry items.',
+        hourly2Title: 'Van + Driver + Moving Help',
+        hourly2Desc: 'VAT included. Van + driver + dedicated moving helper for fast loading, stairs & heavy furniture.',
+        estForHoursLabel: 'Estimate for selected hours:',
+        hoursCardTitle: 'Estimated moving duration (2 h – 8 h)',
+        hoursCardSub: 'Slide or tap an hour mark to update your live estimate.',
+        step3Label: 'STEP 03 / 03',
+        step3Heading: 'Optional add-ons & live receipt.',
+        extraBoxesTitle: 'Moving Boxes',
+        extraBoxesDesc: 'Large moving boxes · Max. weight 40 kg · External dimensions: (L) 58 × (W) 35 × (H) 41 cm · Free delivery in Tampere',
+        box10Title: '10 boxes',
+        box20Title: '20 boxes',
+        inclDeliveryLabel: 'incl. delivery',
+        extraAssemblyBadge: 'At fixed affordable prices',
+        extraAssemblyTitle: 'Furniture assembly & disassembly',
+        extraAssemblyDesc: 'Beds, wardrobes, and tables disassembled and reassembled carefully. Confirmed at a fixed affordable rate before moving day.',
+        extraAssemblyFooter: 'At fixed affordable prices',
+        extraCleaningTitle: 'Move-out cleaning',
+        extraCleaningDesc: 'Complete move-out cleaning priced by apartment size (200 € / 250 € / 300 € / 350 €).',
+        cleaningLinkedCaption: 'Linked to apartment size',
+        cleaningPickSizeCaption: 'Select apartment size',
+        cleaningAddLabel: '+ Add',
+        cleaningAddedLabel: '✓ Added',
+        summaryCardTitle: 'Your TampereMuutto Summary',
+        summaryCardSub: 'VAT 25.5% included • Transparent Tampere pricing.',
+        dueTodayBadge: '0 € due today',
+        vatIncludedLabel: 'VAT 25.5% included',
+        zeroUpfrontNote: '0 € due today — pay only after move completion & inspection.',
+        ctaLockPrice: 'Reserve Date — 0 € Today →',
+        stickyCtaBtn: 'Reserve Date — 0 € Today',
+        localEyebrow: 'TAMPERE & PIRKANMAA COVERAGE • 044 931 8824',
+        localHeading: 'Moving across Tampere and Pirkanmaa.',
+        localBody: 'Same clear pricing across Keskusta, Kaleva, Hervanta, Tammela, Vuores, Tesoma, Lielahti, Pirkkala, Nokia, and Ylöjärvi.',
+        faqHeading: 'Frequently Asked Questions',
+        faq1Q: 'Should I choose a Fixed-Price Home Removal or a Fixed Hourly Rate?',
+        faq1A: 'Fixed-Price Home Removals (300 € for 0–25 m², 350 € for 25–35 m², 400 € for 35–45 m², and 450 € for 45–55 m²) give you a predictable total with movers, van, security, and VAT included. If you only need a van with driver (100 €/h) or van, driver and moving help (150 €/h) for a shorter load or partial move, choose Fixed Hourly Rate.',
+        faq2Q: 'Is VAT 25.5% included in all listed TampereMuutto prices?',
+        faq2A: 'Yes. Every fixed apartment removal tier (300 €–450 €) and both hourly rates (100 €/h and 150 €/h) already include Finnish VAT 25.5%, moving blankets, straps, and cargo protection.',
+        faq3Q: 'When do I pay for my move?',
+        faq3A: 'You pay 0 € today when reserving your moving date. Payment is settled only after your move is completed and inspected.',
+        footerTagline: 'Tampere & Pirkanmaa • 044 931 8824 • tyozyoy@gmail.com',
+        modalBadge: '0 € DUE TODAY • TAMPEREMUUTTO.FI',
+        modalTitle: 'Reserve your TampereMuutto date.',
+        fieldDateLabel: 'Moving Date *',
+        fieldTimeLabel: 'Time Window *',
+        timeMorning: 'Morning (08:00–12:00)',
+        timeAfternoon: 'Afternoon (12:00–17:00)',
+        timeFlexible: 'Flexible',
+        fieldPickupLabel: 'Pickup Address in Tampere *',
+        fieldPickupPlaceholder: 'Itsenäisyydenkatu 18, Kaleva',
+        fieldDropoffLabel: 'Drop-off Address *',
+        fieldDropoffPlaceholder: 'Opiskelijankatu 4, Hervanta',
+        fieldNameLabel: 'Full Name *',
+        fieldNamePlaceholder: 'Mikko Laine',
+        fieldPhoneLabel: 'Phone / WhatsApp *',
+        fieldEmailLabel: 'Customer Email',
+        fieldNotesLabel: 'Extra Notes (stairs, elevator, heavy items)',
+        fieldNotesPlaceholder: '4th floor, elevator, washing machine...',
+        modalSubmitBtn: 'Confirm Reservation — 0 € Today →',
+        modalSendingBtn: 'Sending reservation...',
+        modalDirectContact: 'Direct Tampere line: 044 931 8824 • Dispatch: tyozyoy@gmail.com',
+        successTitle: 'Date reserved — 0 € due today.',
+        backupEmailBtn: 'Email tyozyoy@gmail.com ↗',
+        backupWhatsAppBtn: 'WhatsApp 044 931 8824 ↗',
+        successCloseBtn: 'Done',
+        lineBoxes10: 'Large Moving Boxes (10 pcs · 58×35×41 cm · incl. delivery)',
+        lineBoxes20: 'Large Moving Boxes (20 pcs · 58×35×41 cm · incl. delivery)',
+        lineAssembly: 'Furniture assembly & disassembly',
+        lineAssemblyRate: '+ fixed affordable rate',
+        lineCleaningPrefix: 'Move-out cleaning'
+      },
+      fi: {
+        navArea: 'Tampere & Pirkanmaa',
+        heroEyebrow: 'TAMPERE • PIRKANMAA • LÄPINÄKYVÄ MUUTTOPALVELU',
+        heroTitle: 'Sinä rentoudut — me hoidamme muuton.',
+        heroSubtitle: 'Valitse kiinteähintainen kotimuutto (300 € – 450 €) tai kiinteä tuntiveloitus (100 €/h tai 150 €/h). Sis. ALV 25,5 %, 0 € etumaksu.',
+        specLabel: 'TAMPEREMUUTTO.FI • SUORA PÄIVYSTYS',
+        specTitle: 'Kiinteät kotimuutot tai selkeä tuntihinta.',
+        trustPill1: 'ALV 25,5 % sisältyy kaikkiin ilmoitettuihin hintoihin',
+        trustPill2: 'Muuttajat, muuttoauto, huovat, liinat & suojaus',
+        trustPill3: '0 € maksu tänään — maksa vasta muuton jälkeen',
+        trustPill4: 'Tampere, Pirkkala, Nokia & Ylöjärvi',
+        heroStartBtn: 'Rakenna muuttosi',
+        step1Label: 'VAIHE 01 / 03',
+        step1Heading: 'Miten haluat hinnoitella muuttosi?',
+        modeFixedTitle: 'Kiinteähintainen kotimuutto',
+        modeFixedDesc: 'Kokonaisvaltainen kiinteä hinta asunnon koon mukaan (0–55 m²). Muuttajat, auto, suojaus ja ALV 25,5 % sisältyvät.',
+        modeHourlyTitle: 'Kiinteä tuntihinta',
+        modeHourlyDesc: 'Läpinäkyvä tuntiveloitus yksittäisille tavaroille, osamuutoille tai joustavaan tarpeeseen. Sis. ALV 25,5 %.',
+        step2Label: 'VAIHE 02 / 03',
+        step2HeadingFixed: 'Valitse asunnon koko.',
+        step2HeadingHourly: 'Valitse tuntipalvelu ja kesto.',
+        quickFixedPill: 'Kiinteä koko',
+        quickHourlyPill: 'Tuntihinta',
+        alkLabel: 'alk.',
+        popularBadge: 'Suosituin',
+        fixedCardDesc: 'Sis. ALV. Muuttajat, auto ja suojaus.',
+        studioLabel: 'Yksiö / Pieni',
+        oneRoomLabel: '1 h / Tilava yksiö',
+        twoRoomSmallLabel: '1–2 huonetta',
+        twoRoomLargeLabel: '2 huonetta',
+        hourlyOption1Tag: 'VAIHTOEHTO 01',
+        hourlyOption2Tag: 'VAIHTOEHTO 02 • KANTOAPU',
+        hourly1Title: 'Pakettiauto + Kuljettaja',
+        hourly1Desc: 'Sis. ALV. Pakettiauto + kokenut kuljettaja. Sopii, kun sinulla on omia kantajia apuna.',
+        hourly2Title: 'Pakettiauto + Kuljettaja + Kantoapu',
+        hourly2Desc: 'Sis. ALV. Pakettiauto + kuljettaja + erillinen kantoapu nopeaan lastaukseen ja portaisiin.',
+        estForHoursLabel: 'Arvio valituille tunneille:',
+        hoursCardTitle: 'Arvioitu kesto (2 h – 8 h)',
+        hoursCardSub: 'Liikuta säädintä tai napauta tuntimäärää.',
+        step3Label: 'VAIHE 03 / 03',
+        step3Heading: 'Valinnaiset lisäpalvelut & erittely.',
+        extraBoxesTitle: 'Muuttolaatikot',
+        extraBoxesDesc: 'Isot muuttolaatikot · Enimmäispaino 40 kg · Ulkomitat: (P) 58 × (L) 35 × (K) 41 cm · Sisältää toimituksen Tampereella',
+        box10Title: '10 laatikkoa',
+        box20Title: '20 laatikkoa',
+        inclDeliveryLabel: 'sis. toimitus',
+        extraAssemblyBadge: 'Kiinteään edulliseen hintaan',
+        extraAssemblyTitle: 'Huonekalujen kasaus ja purku',
+        extraAssemblyDesc: 'Sängyt, kaapit ja pöydät puretaan ja kootaan huolellisesti. Kiinteä edullinen hinta vahvistetaan ennen muuttopäivää.',
+        extraAssemblyFooter: 'Kiinteään edulliseen hintaan',
+        extraCleaningTitle: 'Muuttosiivous',
+        extraCleaningDesc: 'Kattava muuttosiivous asunnon koon mukaan (200 € / 250 € / 300 € / 350 €).',
+        cleaningLinkedCaption: 'Linkitetty asunnon kokoon',
+        cleaningPickSizeCaption: 'Valitse asunnon koko',
+        cleaningAddLabel: '+ Lisää',
+        cleaningAddedLabel: '✓ Lisätty',
+        summaryCardTitle: 'TampereMuutto-yhteenvetosi',
+        summaryCardSub: 'Sis. ALV 25,5 % • Läpinäkyvä tamperelainen hinnoittelu.',
+        dueTodayBadge: '0 € maksu tänään',
+        vatIncludedLabel: 'sis. ALV 25,5 %',
+        zeroUpfrontNote: '0 € maksu tänään — maksa vasta muuton ja tarkastuksen jälkeen.',
+        ctaLockPrice: 'Varaa päivä — 0 € tänään →',
+        stickyCtaBtn: 'Varaa päivä — 0 € tänään',
+        localEyebrow: 'TAMPERE & PIRKANMAA ALUE • 044 931 8824',
+        localHeading: 'Muutot koko Tampereella ja Pirkanmaalla.',
+        localBody: 'Sama selkeä hinnoittelu alueilla Keskusta, Kaleva, Hervanta, Tammela, Vuores, Tesoma, Lielahti, Pirkkala, Nokia ja Ylöjärvi.',
+        faqHeading: 'Usein kysytyt kysymykset',
+        faq1Q: 'Valitsenko kiinteähintaisen kotimuuton vai kiinteän tuntihinnan?',
+        faq1A: 'Kiinteähintaiset kotimuutot (300 € / 0–25 m², 350 € / 25–35 m², 400 € / 35–45 m² ja 450 € / 45–55 m²) tarjoavat ennakoitavan kokonaishinnan, johon sisältyvät muuttajat, auto, suojaus ja ALV. Jos tarvitset vain pakettiauton ja kuljettajan (100 €/h) tai auton, kuljettajan ja kantoavun (150 €/h) lyhyempään siirtoon, valitse kiinteä tuntihinta.',
+        faq2Q: 'Sisältyykö ALV 25,5 % kaikkiin TampereMuuton hintoihin?',
+        faq2A: 'Kyllä. Jokainen kiinteä asuntomuutto (300 €–450 €) ja molemmat tuntihinnat (100 €/h ja 150 €/h) sisältävät ALV 25,5 %, suojahuovat, liinat ja tavaroiden suojauksen.',
+        faq3Q: 'Milloin muutto maksetaan?',
+        faq3A: 'Maksat 0 € tänään varatessasi muuttopäivän. Maksu suoritetaan vasta, kun muutto on valmis ja tarkastettu.',
+        footerTagline: 'Tampere & Pirkanmaa • 044 931 8824 • tyozyoy@gmail.com',
+        modalBadge: '0 € MAKSU TÄNÄÄN • TAMPEREMUUTTO.FI',
+        modalTitle: 'Varaa TampereMuutto-päiväsi.',
+        fieldDateLabel: 'Muuttopäivä *',
+        fieldTimeLabel: 'Aikatoive *',
+        timeMorning: 'Aamupäivä (08:00–12:00)',
+        timeAfternoon: 'Iltapäivä (12:00–17:00)',
+        timeFlexible: 'Joustava',
+        fieldPickupLabel: 'Lähtöosoite Tampereella *',
+        fieldPickupPlaceholder: 'Itsenäisyydenkatu 18, Kaleva',
+        fieldDropoffLabel: 'Määränpää *',
+        fieldDropoffPlaceholder: 'Opiskelijankatu 4, Hervanta',
+        fieldNameLabel: 'Koko nimi *',
+        fieldNamePlaceholder: 'Mikko Laine',
+        fieldPhoneLabel: 'Puhelin / WhatsApp *',
+        fieldEmailLabel: 'Sähköpostiosoite',
+        fieldNotesLabel: 'Lisätiedot (portaat, hissi, raskaat tavarat)',
+        fieldNotesPlaceholder: '4. kerros, hissi, pesukone...',
+        modalSubmitBtn: 'Vahvista varaus — 0 € tänään →',
+        modalSendingBtn: 'Lähetetään varausta...',
+        modalDirectContact: 'Tampereen suora numero: 044 931 8824 • Päivystys: tyozyoy@gmail.com',
+        successTitle: 'Päivä varattu — 0 € maksu tänään.',
+        backupEmailBtn: 'Lähetä sähköpostilla ↗',
+        backupWhatsAppBtn: 'WhatsApp 044 931 8824 ↗',
+        successCloseBtn: 'Valmis',
+        lineBoxes10: 'Isot muuttolaatikot (10 kpl · 58×35×41 cm · sis. toimitus)',
+        lineBoxes20: 'Isot muuttolaatikot (20 kpl · 58×35×41 cm · sis. toimitus)',
+        lineAssembly: 'Huonekalujen kasaus ja purku',
+        lineAssemblyRate: '+ kiinteä edullinen hinta',
+        lineCleaningPrefix: 'Muuttosiivous'
+      }
+    };
+
+    function formatEuro(amount) {
+      return `${Number(amount).toFixed(0)} €`;
+    }
+
+    function getActiveCleaningTier() {
+      const tierId = state.mode === 'fixed' ? state.fixedTierId : state.cleaningSizeTierId;
+      return FIXED_TIERS[tierId] || FIXED_TIERS['25_35'];
+    }
+
+    function calculateTotals() {
+      let baseLabel = '';
+      let basePrice = 0;
+      let shortMeta = '';
+
+      if (state.mode === 'fixed') {
+        const tier = FIXED_TIERS[state.fixedTierId] || FIXED_TIERS['25_35'];
+        baseLabel = state.lang === 'en' ? tier.nameEn : tier.nameFi;
+        basePrice = tier.price;
+        shortMeta = `${state.lang === 'en' ? 'Fixed' : 'Kiinteä'} ${tier.sizeLabel}`;
+      } else {
+        const tier = HOURLY_TIERS[state.hourlyTierId] || HOURLY_TIERS.van_driver;
+        const planTitle = state.lang === 'en' ? tier.nameEn : tier.nameFi;
+        basePrice = tier.rate * state.hours;
+        baseLabel = `${planTitle} × ${state.hours} h`;
+        shortMeta = `${tier.rate} € / h × ${state.hours} h`;
+      }
+
+      let extrasTotal = 0;
+      const selectedAddons = [];
+      const activeCleaningTier = getActiveCleaningTier();
+
+      if (state.extras.boxBundle && BOX_BUNDLES[state.extras.boxBundle]) {
+        const bundle = BOX_BUNDLES[state.extras.boxBundle];
+        extrasTotal += bundle.price;
+        selectedAddons.push(`Large Moving Boxes (${bundle.count} pcs · 58×35×41 cm · incl. delivery: +${bundle.price} €)`);
+      }
+      if (state.extras.assembly) {
+        selectedAddons.push('Furniture assembly & disassembly (at fixed affordable prices)');
+      }
+      if (state.extras.cleaning) {
+        extrasTotal += activeCleaningTier.cleaningPrice;
+        selectedAddons.push(`Move-out cleaning (${activeCleaningTier.sizeLabel}: +${activeCleaningTier.cleaningPrice} €)`);
+      }
+
+      return {
+        baseLabel,
+        basePrice,
+        shortMeta,
+        extrasTotal,
+        selectedAddons,
+        activeCleaningTier,
+        hasAssembly: state.extras.assembly,
+        total: basePrice + extrasTotal
+      };
+    }
+
+    function smoothScrollTo(elementId) {
+      const el = document.getElementById(elementId);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    function selectPricingMode(mode, shouldScroll = false) {
+      if (mode !== 'fixed' && mode !== 'hourly') return;
+      state.mode = mode;
+      if (mode === 'fixed') {
+        state.cleaningSizeTierId = state.fixedTierId;
+      }
+      renderUI();
+      if (shouldScroll) {
+        smoothScrollTo('step2Section');
+      }
+    }
+
+    function selectFixedTier(tierId, shouldScroll = false) {
+      if (!FIXED_TIERS[tierId]) return;
+      state.mode = 'fixed';
+      state.fixedTierId = tierId;
+      state.cleaningSizeTierId = tierId;
+      renderUI();
+      if (shouldScroll) {
+        smoothScrollTo('step3Section');
+      }
+    }
+
+    function selectCleaningSizeTier(tierId) {
+      if (!FIXED_TIERS[tierId]) return;
+      if (state.mode === 'fixed') {
+        state.fixedTierId = tierId;
+      }
+      state.cleaningSizeTierId = tierId;
+      state.extras.cleaning = true;
+      renderUI();
+    }
+
+    function selectBoxBundle(count) {
+      if (!BOX_BUNDLES[count]) return;
+      state.extras.boxBundle = state.extras.boxBundle === count ? null : count;
+      renderUI();
+    }
+
+    function selectHourlyTier(tierId) {
+      if (!HOURLY_TIERS[tierId]) return;
+      state.mode = 'hourly';
+      state.hourlyTierId = tierId;
+      renderUI();
+    }
+
+    function updateHours(val) {
+      const parsed = Math.min(8, Math.max(2, parseInt(val, 10) || 3));
+      state.hours = parsed;
+      const slider = document.getElementById('hoursSlider');
+      if (slider && parseInt(slider.value, 10) !== parsed) {
+        slider.value = parsed;
+      }
+      renderUI();
+    }
+
+    function toggleExtra(key) {
+      if (key === 'assembly' || key === 'cleaning') {
+        state.extras[key] = !state.extras[key];
+        renderUI();
+      }
+    }
+
+    function toggleLanguage() {
+      state.lang = state.lang === 'en' ? 'fi' : 'en';
+      document.documentElement.lang = state.lang;
+      document.getElementById('langLabel').textContent = state.lang === 'en' ? 'FI' : 'EN';
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (i18n[state.lang][key]) {
+          el.textContent = i18n[state.lang][key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (i18n[state.lang][key]) {
+          el.setAttribute('placeholder', i18n[state.lang][key]);
+        }
+      });
+
+      renderUI();
+    }
+
+    function renderUI() {
+      const { baseLabel, basePrice, shortMeta, selectedAddons, activeCleaningTier, hasAssembly, total } = calculateTotals();
+      const formattedTotal = formatEuro(total);
+
+      // Step 01 Mode Cards
+      const modeFixedBtn = document.getElementById('modeFixedBtn');
+      const modeHourlyBtn = document.getElementById('modeHourlyBtn');
+      const quickFixed = document.getElementById('quickSwitchFixed');
+      const quickHourly = document.getElementById('quickSwitchHourly');
+      const fixedPanel = document.getElementById('fixedTiersPanel');
+      const hourlyPanel = document.getElementById('hourlyTiersPanel');
+      const step2Heading = document.getElementById('step2Heading');
+
+      if (state.mode === 'fixed') {
+        modeFixedBtn.classList.add('shadow-apple-selected', 'border-ink');
+        modeFixedBtn.classList.remove('border-hairline');
+        modeHourlyBtn.classList.remove('shadow-apple-selected', 'border-ink');
+        modeHourlyBtn.classList.add('border-hairline');
+
+        quickFixed.classList.add('bg-ink', 'text-white');
+        quickFixed.classList.remove('text-muted');
+        quickHourly.classList.remove('bg-ink', 'text-white');
+        quickHourly.classList.add('text-muted');
+
+        fixedPanel.classList.remove('hidden');
+        hourlyPanel.classList.add('hidden');
+        step2Heading.textContent = i18n[state.lang].step2HeadingFixed;
+      } else {
+        modeHourlyBtn.classList.add('shadow-apple-selected', 'border-ink');
+        modeHourlyBtn.classList.remove('border-hairline');
+        modeFixedBtn.classList.remove('shadow-apple-selected', 'border-ink');
+        modeFixedBtn.classList.add('border-hairline');
+
+        quickHourly.classList.add('bg-ink', 'text-white');
+        quickHourly.classList.remove('text-muted');
+        quickFixed.classList.remove('bg-ink', 'text-white');
+        quickFixed.classList.add('text-muted');
+
+        hourlyPanel.classList.remove('hidden');
+        fixedPanel.classList.add('hidden');
+        step2Heading.textContent = i18n[state.lang].step2HeadingHourly;
+      }
+
+      // Highlight selected Fixed Apartment Tier Card
+      Object.keys(FIXED_TIERS).forEach((id) => {
+        const card = document.getElementById(`fixedCard_${id}`);
+        if (!card) return;
+        const checkSpan = card.querySelector('.tier-check');
+        if (state.fixedTierId === id) {
+          card.classList.add('shadow-apple-selected', 'border-ink');
+          card.classList.remove('border-hairline');
+          if (checkSpan) checkSpan.textContent = '✓';
+        } else {
+          card.classList.remove('shadow-apple-selected', 'border-ink');
+          card.classList.add('border-hairline');
+          if (checkSpan) checkSpan.textContent = '';
+        }
+      });
+
+      // Highlight selected Hourly Tier Card & update subtotals
+      const h100 = document.getElementById('hourlyCard_van_driver');
+      const h150 = document.getElementById('hourlyCard_van_driver_help');
+      if (state.hourlyTierId === 'van_driver') {
+        h100.classList.add('shadow-apple-selected', 'border-ink');
+        h100.classList.remove('border-hairline');
+        h150.classList.remove('shadow-apple-selected', 'border-ink');
+        h150.classList.add('border-hairline');
+      } else {
+        h150.classList.add('shadow-apple-selected', 'border-ink');
+        h150.classList.remove('border-hairline');
+        h100.classList.remove('shadow-apple-selected', 'border-ink');
+        h100.classList.add('border-hairline');
+      }
+
+      document.getElementById('card100Subtotal').textContent = formatEuro(100 * state.hours);
+      document.getElementById('card150Subtotal').textContent = formatEuro(150 * state.hours);
+      document.getElementById('hoursCountDisplay').textContent = state.hours;
+      const activeRate = HOURLY_TIERS[state.hourlyTierId].rate;
+      document.getElementById('hourlyEstimateBadge').textContent = formatEuro(activeRate * state.hours);
+
+      document.querySelectorAll('.hour-pill').forEach((pill) => {
+        const h = parseInt(pill.getAttribute('data-hour-pill'), 10);
+        if (h === state.hours) {
+          pill.classList.add('bg-ink', 'text-white', 'border-ink');
+          pill.classList.remove('bg-stonebg', 'text-ink', 'border-hairline');
+        } else {
+          pill.classList.remove('bg-ink', 'text-white', 'border-ink');
+          pill.classList.add('bg-stonebg', 'text-ink', 'border-hairline');
+        }
+      });
+
+      // 1. Moving Boxes UI state (None | 10 boxes 60 € | 20 boxes 90 €)
+      const boxesCard = document.getElementById('extraBoxesCard');
+      const boxesBadge = document.getElementById('extraBoxesBadge');
+      const box10Btn = document.getElementById('boxOption10Btn');
+      const box20Btn = document.getElementById('boxOption20Btn');
+
+      if (state.extras.boxBundle) {
+        boxesCard.classList.add('shadow-apple-selected', 'border-ink');
+        boxesCard.classList.remove('border-hairline');
+        boxesBadge.textContent = `+ ${BOX_BUNDLES[state.extras.boxBundle].price} €`;
+        boxesBadge.classList.add('bg-ink', 'text-white', 'border-ink');
+        boxesBadge.classList.remove('bg-stonebg', 'text-ink', 'border-hairline');
+      } else {
+        boxesCard.classList.remove('shadow-apple-selected', 'border-ink');
+        boxesCard.classList.add('border-hairline');
+        boxesBadge.textContent = '60 € / 90 €';
+        boxesBadge.classList.remove('bg-ink', 'text-white', 'border-ink');
+        boxesBadge.classList.add('bg-stonebg', 'text-ink', 'border-hairline');
+      }
+
+      [10, 20].forEach((count) => {
+        const btn = count === 10 ? box10Btn : box20Btn;
+        if (state.extras.boxBundle === count) {
+          btn.classList.add('border-ink', 'bg-white', 'ring-1', 'ring-ink');
+          btn.classList.remove('border-hairline', 'bg-stonebg');
+        } else {
+          btn.classList.remove('border-ink', 'bg-white', 'ring-1', 'ring-ink');
+          btn.classList.add('border-hairline', 'bg-stonebg');
+        }
+      });
+
+      // 2. Furniture Assembly & Disassembly UI state (No numeric price)
+      const assemblyBtn = document.getElementById('extraAssemblyBtn');
+      const assemblyCheck = document.getElementById('extraAssemblyCheck');
+      const assemblyStateText = document.getElementById('extraAssemblyStateText');
+      if (state.extras.assembly) {
+        assemblyBtn.classList.add('shadow-apple-selected', 'border-ink');
+        assemblyBtn.classList.remove('border-hairline');
+        assemblyCheck.classList.add('bg-ink', 'border-ink');
+        assemblyCheck.classList.remove('border-hairline');
+        assemblyStateText.textContent = i18n[state.lang].cleaningAddedLabel;
+      } else {
+        assemblyBtn.classList.remove('shadow-apple-selected', 'border-ink');
+        assemblyBtn.classList.add('border-hairline');
+        assemblyCheck.classList.remove('bg-ink', 'border-ink');
+        assemblyCheck.classList.add('border-hairline');
+        assemblyStateText.textContent = i18n[state.lang].cleaningAddLabel;
+      }
+
+      // 3. Move-Out Cleaning UI state (200 € / 250 € / 300 € / 350 € by apartment size)
+      const cleaningCard = document.getElementById('extraCleaningCard');
+      const cleaningToggleBtn = document.getElementById('extraCleaningToggleBtn');
+      const cleaningPricePill = document.getElementById('extraCleaningPrice');
+      const cleaningSizeCaption = document.getElementById('cleaningSizeCaption');
+      const cleaningAddRemoveLink = document.getElementById('cleaningAddRemoveLink');
+
+      cleaningPricePill.textContent = `+ ${activeCleaningTier.cleaningPrice} €`;
+      cleaningSizeCaption.textContent =
+        state.mode === 'fixed'
+          ? i18n[state.lang].cleaningLinkedCaption
+          : i18n[state.lang].cleaningPickSizeCaption;
+      cleaningAddRemoveLink.textContent = state.extras.cleaning
+        ? i18n[state.lang].cleaningAddedLabel
+        : i18n[state.lang].cleaningAddLabel;
+
+      if (state.extras.cleaning) {
+        cleaningCard.classList.add('shadow-apple-selected', 'border-ink');
+        cleaningCard.classList.remove('border-hairline');
+        cleaningToggleBtn.classList.add('bg-ink', 'border-ink');
+        cleaningToggleBtn.classList.remove('border-hairline');
+      } else {
+        cleaningCard.classList.remove('shadow-apple-selected', 'border-ink');
+        cleaningCard.classList.add('border-hairline');
+        cleaningToggleBtn.classList.remove('bg-ink', 'border-ink');
+        cleaningToggleBtn.classList.add('border-hairline');
+      }
+
+      document.querySelectorAll('.cleaning-size-pill').forEach((pill) => {
+        const tierId = pill.getAttribute('data-cleaning-tier');
+        if (tierId === activeCleaningTier.id) {
+          pill.classList.add('bg-ink', 'text-white', 'border-ink');
+          pill.classList.remove('bg-stonebg', 'text-ink', 'border-hairline');
+        } else {
+          pill.classList.remove('bg-ink', 'text-white', 'border-ink');
+          pill.classList.add('bg-stonebg', 'text-ink', 'border-hairline');
+        }
+      });
+
+      // Live Receipt Line Items
+      const lineItemsEl = document.getElementById('summaryLineItems');
+      let linesHtml = `
+        <div class="flex items-center justify-between gap-4">
+          <span class="text-ink font-semibold">${baseLabel}</span>
+          <span class="text-ink font-bold shrink-0">${formatEuro(basePrice)}</span>
+        </div>
+      `;
+
+      if (state.extras.boxBundle && BOX_BUNDLES[state.extras.boxBundle]) {
+        const bundle = BOX_BUNDLES[state.extras.boxBundle];
+        const boxLineLabel = bundle.count === 10 ? i18n[state.lang].lineBoxes10 : i18n[state.lang].lineBoxes20;
+        linesHtml += `
+          <div class="flex items-center justify-between gap-4 text-muted">
+            <span>${boxLineLabel}</span>
+            <span class="font-semibold text-ink shrink-0">${formatEuro(bundle.price)}</span>
+          </div>
+        `;
+      }
+      if (state.extras.assembly) {
+        linesHtml += `
+          <div class="flex items-center justify-between gap-4 text-muted">
+            <span>${i18n[state.lang].lineAssembly}</span>
+            <span class="font-bold text-amberdeep shrink-0">${i18n[state.lang].lineAssemblyRate}</span>
+          </div>
+        `;
+      }
+      if (state.extras.cleaning) {
+        linesHtml += `
+          <div class="flex items-center justify-between gap-4 text-muted">
+            <span>${i18n[state.lang].lineCleaningPrefix} (${activeCleaningTier.sizeLabel})</span>
+            <span class="font-semibold text-ink shrink-0">${formatEuro(activeCleaningTier.cleaningPrice)}</span>
+          </div>
+        `;
+      }
+
+      lineItemsEl.innerHTML = linesHtml;
+
+      const assemblySuffixEl = document.getElementById('summaryAssemblySuffix');
+      const stickyAssemblyNoteEl = document.getElementById('stickyAssemblyNote');
+      if (hasAssembly) {
+        assemblySuffixEl.textContent = i18n[state.lang].lineAssemblyRate;
+        assemblySuffixEl.classList.remove('hidden');
+        stickyAssemblyNoteEl.textContent = i18n[state.lang].lineAssemblyRate;
+        stickyAssemblyNoteEl.classList.remove('hidden');
+      } else {
+        assemblySuffixEl.classList.add('hidden');
+        stickyAssemblyNoteEl.classList.add('hidden');
+      }
+
+      const displayTotalWithNote = hasAssembly
+        ? `${formattedTotal} (${i18n[state.lang].lineAssemblyRate})`
+        : formattedTotal;
+
+      document.getElementById('summaryTotalDisplay').textContent = formattedTotal;
+      document.getElementById('stickyTotalPrice').textContent = formattedTotal;
+      document.getElementById('headerTotalPill').textContent = formattedTotal;
+      document.getElementById('stickyRateMeta').textContent = shortMeta;
+      document.getElementById('stickyPackageTitle').textContent = `${baseLabel} • VAT 25.5% incl.`;
+
+      const addonsSuffix = selectedAddons.length > 0 ? ` + ${selectedAddons.length} add-on(s)` : '';
+      document.getElementById('modalPackageSummary').textContent =
+        `${baseLabel}${addonsSuffix} — ${displayTotalWithNote} VAT incl.`;
+    }
+
+    function openBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      document.getElementById('bookingFormState').classList.remove('hidden');
+      document.getElementById('bookingSuccessState').classList.add('hidden');
+
+      const dateInput = document.getElementById('moveDate');
+      if (!dateInput.value) {
+        const defaultDate = new Date();
+        defaultDate.setDate(defaultDate.getDate() + 2);
+        dateInput.value = defaultDate.toISOString().split('T')[0];
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    async function submitBooking(event) {
+      event.preventDefault();
+
+      const submitBtn = document.getElementById('bookingSubmitBtn');
+      const submitSpinner = document.getElementById('submitSpinner');
+      const submitBtnText = document.getElementById('submitBtnText');
+
+      const moveDate = document.getElementById('moveDate').value;
+      const timeWindow = document.getElementById('timeWindow').value;
+      const pickupAddress = document.getElementById('pickupAddress').value.trim();
+      const dropoffAddress = document.getElementById('dropoffAddress').value.trim();
+      const customerName = document.getElementById('customerName').value.trim();
+      const customerPhone = document.getElementById('customerPhone').value.trim();
+      const customerEmail = document.getElementById('customerEmail').value.trim();
+      const notes = document.getElementById('bookingNotes').value.trim();
+      const { baseLabel, selectedAddons, hasAssembly, total } = calculateTotals();
+      const formattedTotal = formatEuro(total);
+      const totalWithAssemblyNote = hasAssembly
+        ? `${formattedTotal} + fixed affordable rate (furniture assembly/disassembly)`
+        : formattedTotal;
+      const randomDigits = Math.floor(1000 + Math.random() * 9000);
+      const bookingRef = `TM-2026-${randomDigits}`;
+
+      submitBtn.disabled = true;
+      submitSpinner.classList.remove('hidden');
+      submitBtnText.textContent = i18n[state.lang].modalSendingBtn;
+
+      const pricingModelLabel = state.mode === 'fixed' ? 'Fixed-Price Home Removal' : 'Fixed Hourly Rate';
+      const addonsSummary = selectedAddons.length > 0 ? selectedAddons.join(', ') : 'None';
+      const subject = `TampereMuutto Reservation [${bookingRef}] — ${baseLabel} (${totalWithAssemblyNote})`;
+
+      const requestPayload = {
+        _subject: subject,
+        _template: 'table',
+        brand: 'TampereMuutto (tamperemuutto.fi)',
+        reference_id: bookingRef,
+        pricing_model: pricingModelLabel,
+        selected_tier: baseLabel,
+        estimated_hours: state.mode === 'hourly' ? `${state.hours} h` : 'Fixed apartment package',
+        optional_addons: addonsSummary,
+        estimated_total: `${totalWithAssemblyNote} (VAT 25.5% included, 0 € due today)`,
+        move_date: moveDate,
+        time_window: timeWindow,
+        pickup_address: pickupAddress,
+        dropoff_address: dropoffAddress,
+        customer_name: customerName,
+        customer_phone: customerPhone,
+        customer_email: customerEmail || 'Not provided',
+        notes: notes || 'None'
+      };
+
+      const plainTextSummary = [
+        `Reference ID: ${bookingRef}`,
+        `Brand: TampereMuutto (tamperemuutto.fi)`,
+        `Pricing Model: ${pricingModelLabel}`,
+        `Selected Option: ${baseLabel}`,
+        `Add-ons: ${addonsSummary}`,
+        `Total: ${totalWithAssemblyNote} (VAT 25.5% included, 0 € due today)`,
+        `Moving Date: ${moveDate} (${timeWindow})`,
+        `Pickup Address: ${pickupAddress}`,
+        `Drop-off Address: ${dropoffAddress}`,
+        `Customer: ${customerName} (${customerPhone}${customerEmail ? ', ' + customerEmail : ''})`,
+        `Notes: ${notes || 'None'}`
+      ].join('\n');
+
+      document.getElementById('mailtoFallbackLink').href =
+        `mailto:${DISPATCH_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(plainTextSummary)}`;
+      document.getElementById('whatsappConfirmLink').href =
+        `https://wa.me/358449318824?text=${encodeURIComponent(`TampereMuutto Reservation ${bookingRef}:\n${plainTextSummary}`)}`;
+
+      let emailSentOk = false;
+
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${DISPATCH_EMAIL}`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(requestPayload)
+        });
+        emailSentOk = res.ok;
+      } catch (err) {
+        emailSentOk = false;
+      } finally {
+        submitBtn.disabled = false;
+        submitSpinner.classList.add('hidden');
+        submitBtnText.textContent = i18n[state.lang].modalSubmitBtn;
+      }
+
+      document.getElementById('bookingRefBadge').textContent = bookingRef;
+
+      if (state.lang === 'en') {
+        document.getElementById('successDetails').textContent = emailSentOk
+          ? `Sent to ${DISPATCH_EMAIL}. TampereMuutto will confirm your ${moveDate} (${timeWindow}) move shortly.`
+          : `Reference ${bookingRef} is generated. Use the quick Email or WhatsApp button below to send a backup copy to ${DISPATCH_EMAIL}.`;
+      } else {
+        document.getElementById('successDetails').textContent = emailSentOk
+          ? `Lähetetty osoitteeseen ${DISPATCH_EMAIL}. TampereMuutto vahvistaa ${moveDate} (${timeWindow}) muuttosi pian.`
+          : `Varaustunnus ${bookingRef} on luotu. Voit lähettää kopion suoraan osoitteeseen ${DISPATCH_EMAIL} alla olevilla painikkeilla.`;
+      }
+
+      document.getElementById('confirmationReceiptBox').innerHTML = `
+        <div class="flex justify-between gap-2"><span class="text-muted">Reference:</span><span class="font-bold text-right tabular-nums">${bookingRef}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Service:</span><span class="font-bold text-right">${baseLabel}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Add-ons:</span><span class="font-semibold text-right">${addonsSummary}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Total:</span><span class="font-extrabold text-right tabular-nums">${totalWithAssemblyNote} (VAT 25.5% incl.)</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Date &amp; Time:</span><span class="font-semibold text-right">${moveDate} • ${timeWindow}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Route:</span><span class="font-semibold text-right">${pickupAddress} → ${dropoffAddress}</span></div>
+        <div class="flex justify-between gap-2"><span class="text-muted">Customer:</span><span class="font-semibold text-right">${customerName} • ${customerPhone}</span></div>
+      `;
+
+      document.getElementById('bookingFormState').classList.add('hidden');
+      document.getElementById('bookingSuccessState').classList.remove('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeBookingModal();
+    });
+    document.getElementById('bookingModal').addEventListener('click', (e) => {
+      if (e.target === e.currentTarget) closeBookingModal();
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderUI();
+    });
+  </script>
+</body>
+</html>

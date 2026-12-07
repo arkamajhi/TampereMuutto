@@ -1,0 +1,20 @@
+# robots.txt for TampereMuutto (https://tamperemuutto.fi/)
+# Allows search engines and AI crawlers to index public moving service pages and structured data.
+
+User-agent: *
+Allow: /
+
+# AI & LLM search crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://tamperemuutto.fi/sitemap.xml
